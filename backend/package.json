@@ -1,0 +1,29 @@
+{
+  "name": "gamazon-backend",
+  "version": "1.1.0",
+  "private": true,
+  "description": "GAmazon logistics API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.4",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "pg": "^8.23.0",
+    "redis": "^5.10.0",
+    "zod": "^4.1.12"
+  }
+}
