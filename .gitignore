@@ -23,6 +23,7 @@ npm-debug.log*
 *.key
 
 # Local scratch files
+<<<<<<< HEAD
 *.log
 
 # Node / JS
@@ -40,3 +41,6 @@ __pycache__/
 # OS / Editor
 .DS_Store
 Thumbs.db
+=======
+*.log
+>>>>>>> 30a8c381aa19b3a7a22664c2de12cb12df096f62
