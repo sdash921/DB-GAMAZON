@@ -1,3 +1,5 @@
+
+
 # GAmazon 🛒
 
 ## About the project
@@ -141,8 +143,15 @@ There are still things we would like to improve:
 - More testing.
 - Better performance for large amounts of data.
 
-## Team
 
-Developed by our university team as a Database course project.
 
 **GAmazon** is still a student project, but we tried to make it look and work like a real logistics platform.
+
+
+# Technical Document
+[GAmazon_Technical_Documentation_Fill_In.docx](https://github.com/user-attachments/files/35691007/GAmazon_Technical_Documentation_Fill_In.docx)
+# Report:
+[GAmazon_Project_Report.docx](https://github.com/user-attachments/files/35690836/GAmazon_Project_Report.docx)
+
+
+
